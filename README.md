@@ -35,7 +35,6 @@ I build on **Free Software** as an ethical and sustainable alternative, and I wo
 
 - 🧮 **[PyEPH](https://github.com/institutohumai/pyeph)** — co-creador. Procesamiento de la Encuesta Permanente de Hogares en Python: estadísticas públicas sin Excel ni planillas rotas.
 - ⚖️ **[DemocracyOS](https://github.com/DemocraciaEnRed)** — maintainer. Ecosistema de participación y deliberación ciudadana usado por gobiernos y organizaciones de toda la región.
-- 🕵️ **[harvester](https://github.com/mpvaldez/harvester)** — librería para recolectar información pública de entidades desde distintas fuentes.
 
 ## 🎛️ Música y código
 
