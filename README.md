@@ -132,12 +132,6 @@ También hago música con código: composiciones algorítmicas en vivo con **Fox
 
 </details>
 
-## 📊 Actividad
-
-<div align="center">
-  <img alt="Estadísticas de mpvaldez en GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mpvaldez&theme=default">
-</div>
-
 ## 📫 Contacto
 
 - ✉️ [marianovaldez92@protonmail.com](mailto:marianovaldez92@protonmail.com)
