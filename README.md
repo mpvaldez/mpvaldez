@@ -4,7 +4,7 @@
 
 **Tecnología con impacto social · Software Libre · Privacidad**
 
-Salta, Argentina · [@frenhofer1](https://x.com/frenhofer1)
+Salta, Argentina
 
 </div>
 
@@ -25,11 +25,14 @@ I build on **Free Software** as an ethical and sustainable alternative, and I wo
 
 </details>
 
-## 📌 Actualmente
+## 📌 Ahora
 
-- 🏛️ Coordinador del área tecnológica en [Democracia en Red](https://democraciaenred.org/)
-- ☁️ Sysadmin en [Reflejar](https://github.com/reflejar)
-- ⚙️ Sysadmin en [AdminSmart](https://github.com/adminSmartLab/)
+<sub>Actualizado: diciembre 2026</sub>
+
+- 🏛️ Coordinación del área tecnológica en [Democracia en Red](https://democraciaenred.org/)
+- ☁️ Sysadmin en [Reflejar](https://github.com/reflejar) y [AdminSmart](https://github.com/adminSmartLab/)
+- 🧮 Mantenimiento de [PyEPH](https://github.com/institutohumai/pyeph) y [DemocracyOS](https://github.com/DemocraciaEnRed)
+- 🎛️ Componiendo con código: FoxDot y SuperCollider
 
 ## 🧩 Proyectos de código abierto
 
@@ -129,10 +132,18 @@ También hago música con código: composiciones algorítmicas en vivo con **Fox
 
 </details>
 
----
+## 📊 Actividad
 
 <div align="center">
-
-<sub>Software Libre, datos públicos y privacidad — desde Salta, para donde haga falta.</sub>
-
+  <img alt="Estadísticas de mpvaldez en GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mpvaldez&theme=default">
 </div>
+
+## 📫 Contacto
+
+- ✉️ [marianovaldez92@protonmail.com](mailto:marianovaldez92@protonmail.com)
+- 🐙 [github.com/mpvaldez](https://github.com/mpvaldez)
+- 💼 Abierto a colaboraciones en tecnología cívica, datos públicos e infraestructura.
+
+---
+
+<div align="center"><sub>Software Libre, datos públicos y privacidad — desde Salta, para donde haga falta.</sub></div>
